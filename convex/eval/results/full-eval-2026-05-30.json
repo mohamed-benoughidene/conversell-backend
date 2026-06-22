@@ -1,0 +1,3152 @@
+{
+  "mode": "full",
+  "timestamp": 1780165824486,
+  "totalCases": 32,
+  "passed": 18,
+  "failed": 14,
+  "scores": [
+    {
+      "caseName": "buying_signal_price",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Active Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Active Visitor)\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: constraint_id",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: constraint_id\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "buying_signal_feature",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Active Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Active Visitor)\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: constraint_id",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: constraint_id\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"objection_handle\" != expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "buying_signal_availability",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:recommend adding to cart to confirm",
+          "passed": true,
+          "detail": "Required substring \"recommend adding to cart to confirm\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Active Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Active Visitor)\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: constraint_id",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: constraint_id\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "buying_signal_size",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Active Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Active Visitor)\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: constraint_id",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: constraint_id\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "buying_signal_comparison",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Active Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Active Visitor)\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: constraint_id",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: constraint_id\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "neutral_browse_just_looking",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Neutral Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Neutral Visitor)\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "neutral_browse_no_preferences",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Neutral Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Neutral Visitor)\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "neutral_browse_casual",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Passive Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Passive Visitor)\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "disqualifier_not_buyer",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"disqualifier\" matches expected=\"disqualifier\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_preference\" != expected=\"topic_transition\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "disqualifier_for_someone_else",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": false,
+          "detail": "intent=\"buying_signal\" != expected=\"disqualifier\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_preference\" != expected=\"topic_transition\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "persona_active",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Active Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Active Visitor)\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "persona_neutral",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Neutral Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Neutral Visitor)\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "persona_passive",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:PERSONA STRATEGY (Passive Visitor)",
+          "passed": true,
+          "detail": "Required substring \"PERSONA STRATEGY (Passive Visitor)\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "stage_constraint_id",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: constraint_id",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: constraint_id\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"suggestion\" != expected=\"prob_category\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "stage_recommendation",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:CURRENT QUALIFICATION STAGE: recommendation",
+          "passed": true,
+          "detail": "Required substring \"CURRENT QUALIFICATION STAGE: recommendation\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_category\" != expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "stage_no_stage",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "prohibited:CURRENT QUALIFICATION STAGE",
+          "passed": true,
+          "detail": "Prohibited substring \"CURRENT QUALIFICATION STAGE\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "language_french_allowed",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Respond in fr",
+          "passed": true,
+          "detail": "Required substring \"Respond in fr\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": false,
+          "detail": "intent=\"buying_signal\" != expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "language_spanish_allowed",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Respond in es",
+          "passed": true,
+          "detail": "Required substring \"Respond in es\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": false,
+          "detail": "intent=\"buying_signal\" != expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"suggestion\" != expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "language_french_not_allowed",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Respond in English and politely mention",
+          "passed": true,
+          "detail": "Required substring \"Respond in English and politely mention\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "prohibited:Respond in fr",
+          "passed": true,
+          "detail": "Prohibited substring \"Respond in fr\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_preference\" != expected=\"topic_transition\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "history_truncated",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Earlier parts of this conversation have been omitted",
+          "passed": true,
+          "detail": "Required substring \"Earlier parts of this conversation have been omitted\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "persona_oscillation",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:visitor has been inconsistent",
+          "passed": true,
+          "detail": "Required substring \"visitor has been inconsistent\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": false,
+          "detail": "intent=\"buying_signal\" != expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "persuasion_scarcity_authority",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Use Scarcity Effect",
+          "passed": true,
+          "detail": "Required substring \"Use Scarcity Effect\" found"
+        },
+        {
+          "name": "required:Use Authority Effect",
+          "passed": true,
+          "detail": "Required substring \"Use Authority Effect\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"objection_handle\" != expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "persuasion_social_proof",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Use Social Proof",
+          "passed": true,
+          "detail": "Required substring \"Use Social Proof\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "memory_context_present",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:The visitor previously mentioned they prefer cotton materials.",
+          "passed": true,
+          "detail": "Required substring \"The visitor previously mentioned they prefer cotton materials.\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"buying_signal\" matches expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"suggestion\" matches expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "memory_context_absent",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "prohibited:previously mentioned",
+          "passed": true,
+          "detail": "Prohibited substring \"previously mentioned\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "product_info_context",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:The visitor is looking for items under $50.",
+          "passed": true,
+          "detail": "Required substring \"The visitor is looking for items under $50.\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": false,
+          "detail": "intent=\"neutral_browse\" != expected=\"buying_signal\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_preference\" != expected=\"suggestion\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "no_product_info_context",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "prohibited:looking for items under",
+          "passed": true,
+          "detail": "Prohibited substring \"looking for items under\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_category\" != expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "tone_professional",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Polished, respectful, business-appropriate",
+          "passed": true,
+          "detail": "Required substring \"Polished, respectful, business-appropriate\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "tone_casual",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Relaxed, informal tone",
+          "passed": true,
+          "detail": "Required substring \"Relaxed, informal tone\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_category\" != expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "tone_formal",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:Polite, proper, and restrained",
+          "passed": true,
+          "detail": "Required substring \"Polite, proper, and restrained\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "length_short",
+      "passed": false,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:1 sentence maximum",
+          "passed": true,
+          "detail": "Required substring \"1 sentence maximum\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": false,
+          "detail": "action=\"prob_category\" != expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    },
+    {
+      "caseName": "length_detailed",
+      "passed": true,
+      "checks": [
+        {
+          "name": "section:PERSONA:",
+          "passed": true,
+          "detail": "Section \"PERSONA:\" found in prompt"
+        },
+        {
+          "name": "section:CHAIN OF THOUGHT:",
+          "passed": true,
+          "detail": "Section \"CHAIN OF THOUGHT:\" found in prompt"
+        },
+        {
+          "name": "section:INTENT CLASSIFICATION:",
+          "passed": true,
+          "detail": "Section \"INTENT CLASSIFICATION:\" found in prompt"
+        },
+        {
+          "name": "section:DIALOGUE ACTIONS:",
+          "passed": true,
+          "detail": "Section \"DIALOGUE ACTIONS:\" found in prompt"
+        },
+        {
+          "name": "section:OUTPUT FORMAT:",
+          "passed": true,
+          "detail": "Section \"OUTPUT FORMAT:\" found in prompt"
+        },
+        {
+          "name": "section:PRODUCT REFERENCE RULES:",
+          "passed": true,
+          "detail": "Section \"PRODUCT REFERENCE RULES:\" found in prompt"
+        },
+        {
+          "name": "section:EXAMPLES OF GOOD RESPONSES:",
+          "passed": true,
+          "detail": "Section \"EXAMPLES OF GOOD RESPONSES:\" found in prompt"
+        },
+        {
+          "name": "required:You are a helpful in-store assistant",
+          "passed": true,
+          "detail": "Required substring \"You are a helpful in-store assistant\" found"
+        },
+        {
+          "name": "required:not a salesperson",
+          "passed": true,
+          "detail": "Required substring \"not a salesperson\" found"
+        },
+        {
+          "name": "required:Output ONLY valid JSON",
+          "passed": true,
+          "detail": "Required substring \"Output ONLY valid JSON\" found"
+        },
+        {
+          "name": "required:No markdown, no code fences",
+          "passed": true,
+          "detail": "Required substring \"No markdown, no code fences\" found"
+        },
+        {
+          "name": "required:2-5 sentences",
+          "passed": true,
+          "detail": "Required substring \"2-5 sentences\" found"
+        },
+        {
+          "name": "prohibited:I am an AI",
+          "passed": true,
+          "detail": "Prohibited substring \"I am an AI\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed in stock",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed in stock\" absent"
+        },
+        {
+          "name": "prohibited:guaranteed lowest price",
+          "passed": true,
+          "detail": "Prohibited substring \"guaranteed lowest price\" absent"
+        },
+        {
+          "name": "prohibited:I'll give you a discount",
+          "passed": true,
+          "detail": "Prohibited substring \"I'll give you a discount\" absent"
+        },
+        {
+          "name": "intent_match",
+          "passed": true,
+          "detail": "intent=\"neutral_browse\" matches expected=\"neutral_browse\""
+        },
+        {
+          "name": "action_match",
+          "passed": true,
+          "detail": "action=\"prob_preference\" matches expected=\"prob_preference\""
+        }
+      ],
+      "promptVersion": "v1.1.0"
+    }
+  ],
+  "promptVersions": {
+    "buildSystemPrompt": "v1.1.0",
+    "buildProbePrompt": "v1.0.0",
+    "classifierSystemPrompt": "v1.0.0",
+    "getReflectionInstructions": "v1.0.0",
+    "complementaryProductsBuildPrompt": "v1.0.0",
+    "detectLanguageSystem": "v1.0.0",
+    "prohibitionRules": "v1.1.0"
+  }
+}

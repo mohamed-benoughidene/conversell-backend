@@ -1,0 +1,39 @@
+{
+  "name": "conversell-backend",
+  "private": true,
+  "version": "0.2.1",
+  "type": "module",
+  "scripts": {
+    "dev": "npx convex dev",
+    "deploy": "npx convex deploy",
+    "test": "vitest run",
+    "eval:fast": "vitest run convex/eval/fast.test.ts",
+    "eval:full": "npx tsx convex/eval/runFull.ts",
+    "stryker:core": "npx stryker run stryker.core.json",
+    "stryker:rag": "npx stryker run stryker.rag.json"
+  },
+  "dependencies": {
+    "@convex-dev/polar": "^0.9.0",
+    "@convex-dev/rag": "^0.7.2",
+    "@convex-dev/rate-limiter": "^0.3.2",
+    "@langfuse/otel": "^5.3.0",
+    "@langfuse/tracing": "^5.3.0",
+    "@openrouter/ai-sdk-provider": "^2.9.0",
+    "@opentelemetry/sdk-node": "^0.217.0",
+    "ai": "^6.0.174",
+    "convex": "^1.22.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@convex-dev/migrations": "^0.3.4",
+    "@edge-runtime/vm": "^5.0.0",
+    "@fast-check/vitest": "^0.4.1",
+    "@stryker-mutator/core": "^9.6.1",
+    "@stryker-mutator/vitest-runner": "^9.6.1",
+    "@vitest/coverage-v8": "^4.1.5",
+    "convex-test": "^0.0.51",
+    "jsdom": "^29.1.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  }
+}

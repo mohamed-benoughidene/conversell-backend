@@ -1,0 +1,44 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "testRunner": "vitest",
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "convex/stateMachine.ts",
+    "convex/conversation.ts",
+    "convex/sessions.ts",
+    "convex/products.ts",
+    "convex/webhooks.ts",
+    "convex/polar.ts",
+    "convex/http.ts"
+  ],
+  "testFiles": [
+    "convex/stateMachine.test.ts",
+    "convex/stateMachine.pbt.test.ts",
+    "convex/conversation.test.ts",
+    "convex/sessions.test.ts",
+    "convex/sessions.mutation.test.ts",
+    "convex/products.test.ts",
+    "convex/sync-retry.test.ts",
+    "convex/webhooks.test.ts",
+    "convex/http.test.ts"
+  ],
+  "ignorePatterns": [
+    ".claude", ".agents", ".stryker-tmp", "reports", "node_modules",
+    "adr", "coverage", "dashboard", "findings", "playwright-report",
+    "plugin", "specs", "tests", "widget", "dist",
+    ".git", ".specify", "convex/.claude"
+  ],
+  "inPlace": false,
+  "reporters": ["progress", "clear-text"],
+  "thresholds": { "high": 80, "low": 60, "break": 0 },
+  "ignoreStatic": true,
+  "concurrency": 4,
+  "timeoutMS": 15000,
+  "timeoutFactor": 2,
+  "dryRunTimeoutMinutes": 10,
+  "maxTestRunnerReuse": 20,
+  "vitest": {
+    "configFile": "vitest.config.ts"
+  }
+}

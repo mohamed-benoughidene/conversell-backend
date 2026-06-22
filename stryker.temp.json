@@ -1,0 +1,54 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "testRunner": "vitest",
+  "coverageAnalysis": "all",
+  "mutate": [
+    "convex/stateMachine.ts"
+  ],
+  "testFiles": [
+    "convex/stateMachine.test.ts",
+    "convex/stateMachine.pbt.test.ts",
+    "convex/conversation.test.ts",
+    "convex/sessions.test.ts",
+    "convex/sessions.mutation.test.ts",
+    "convex/products.test.ts",
+    "convex/sync-retry.test.ts",
+    "convex/webhooks.test.ts"
+  ],
+  "ignorePatterns": [
+    ".claude",
+    ".agents",
+    ".stryker-tmp",
+    "reports",
+    "node_modules",
+    "adr",
+    "coverage",
+    "dashboard",
+    "findings",
+    "playwright-report",
+    "plugin",
+    "specs",
+    "tests",
+    "widget",
+    "dist",
+    ".git",
+    ".specify",
+    "convex/.claude"
+  ],
+  "inPlace": false,
+  "reporters": [
+    "progress",
+    "clear-text"
+  ],
+  "thresholds": {
+    "high": 80,
+    "low": 60,
+    "break": 0
+  },
+  "ignoreStatic": false,
+  "concurrency": 4,
+  "vitest": {
+    "configFile": "vitest.config.ts"
+  }
+}

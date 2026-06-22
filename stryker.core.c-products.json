@@ -1,0 +1,33 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "testRunner": "vitest",
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "convex/products.ts",
+    "convex/polar.ts"
+  ],
+  "testFiles": [
+    "convex/products.test.ts",
+    "convex/sync-retry.test.ts",
+    "convex/polar.test.ts"
+  ],
+  "ignorePatterns": [
+    ".claude", ".agents", ".stryker-tmp", "reports", "node_modules",
+    "adr", "coverage", "dashboard", "findings", "playwright-report",
+    "plugin", "specs", "tests", "widget", "dist",
+    ".git", ".specify", "convex/.claude"
+  ],
+  "inPlace": false,
+  "reporters": ["progress", "clear-text"],
+  "thresholds": { "high": 80, "low": 60, "break": 0 },
+  "ignoreStatic": true,
+  "concurrency": 4,
+  "timeoutMS": 10000,
+  "timeoutFactor": 2,
+  "dryRunTimeoutMinutes": 5,
+  "maxTestRunnerReuse": 30,
+  "vitest": {
+    "configFile": "vitest.config.ts"
+  }
+}
